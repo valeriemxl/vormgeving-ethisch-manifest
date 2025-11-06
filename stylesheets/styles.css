@@ -1,0 +1,102 @@
+/* Reset & base */
+* { box-sizing:border-box; margin:0; padding:0; }
+body, html { font-family:"Inter",sans-serif; background:#0b0b0b; color:#fff; height:100%; }
+.poster-container { display:flex; justify-content:center; padding:40px; }
+.poster { max-width:900px; display:flex; flex-direction:column; gap:60px; }
+
+/* Highlight accent */
+.highlight { color:#d6453f; font-weight:800; }
+
+/* Section base */
+.section { text-align:center; line-height:1.4; }
+
+/* A. Hero / Inleiding */
+.section--intro h1 {
+  font-family:"DM Serif Display",serif;
+  font-size:5rem;
+  font-weight:800;
+  letter-spacing:-0.02em;
+  line-height:1.05;
+}
+.section--intro .intro-sub {
+  font-size:1.8rem;
+  font-weight:500;
+  margin-top:16px;
+  opacity:0.85;
+}
+
+/* B. Middensectie */
+.section--middle p {
+  font-size:2rem;
+  font-weight:600;
+  margin:16px 0;
+}
+
+/* C. Filosofische kern */
+.section--philosophy p {
+  font-size:1.5rem;
+  font-weight:500;
+  margin:12px 0;
+  opacity:0.9;
+}
+.section--philosophy .quote {
+  font-style:italic;
+  color:#f6c84c;
+  margin-top:16px;
+}
+
+/* D. Voorbeelden / oproep */
+.section--practical p {
+  font-size:1.6rem;
+  font-weight:600;
+  margin:12px 0;
+  line-height:1.5;
+}
+
+/* E. Concrete richtlijnen */
+.section--guidelines ul {
+  list-style:none;
+  font-size:1.4rem;
+  font-weight:500;
+  line-height:1.6;
+  text-align:left;
+  margin:20px auto;
+  max-width:700px;
+}
+.section--guidelines li {
+  margin:10px 0;
+  padding-left:10px;
+  position:relative;
+}
+.section--guidelines li::before {
+  content:"✦";
+  color:#d6453f;
+  position:absolute;
+  left: -15px;
+}
+
+/* F. Hero afsluitend */
+.section--hero p {
+  font-family:"DM Serif Display",serif;
+  font-size:2.5rem;
+  font-weight:800;
+  margin:8px 0;
+}
+.section--hero .hero-sub {
+  font-size:1.5rem;
+  font-weight:600;
+  color:#f6c84c;
+  margin-top:10px;
+}
+
+/* Responsive */
+@media(max-width:700px){
+  .section--intro h1{font-size:3rem;}
+  .section--intro .intro-sub{font-size:1.4rem;}
+  .section--middle p{font-size:1.5rem;}
+  .section--philosophy p{font-size:1.2rem;}
+  .section--practical p{font-size:1.3rem;}
+  .section--guidelines ul{font-size:1.2rem;}
+  .section--hero p{font-size:1.8rem;}
+  .section--hero .hero-sub{font-size:1.2rem;}
+}
